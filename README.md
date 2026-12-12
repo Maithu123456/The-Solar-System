@@ -1,2 +1,1 @@
-# The-Solar-System
-A Website about the wonders of our solar system !
+The Solar System is a website made with basic HTML, that explains about the planets of the Solar System. It also uses CSS to Color the webpage. It is a static content Webpage, and does not has any sort of cookies. You can scroll to see details about various planets. Also, the cursor changes in this webpage, and I have used CSS for that.
